@@ -13,7 +13,7 @@ For the maintainer after 3 years, not for yourself.
 
 <img width="553" alt="359784834-39673632-3bc4-4e67-b14d-cbcf6b02c863" src="https://github.com/user-attachments/assets/43df5c01-fd02-4bac-829e-e5d6afd66f63" />
 
-- 必ずパターン化すること(再利用性)
+- 主観を持たず、必ずパターン化すること(再利用性)
 - 通信のロジックはコンポーネントとは切り分けること
 - パターン化したコンポーネントには文字列やコンテンツは含めない。Propsで受け渡すこと。
 - 適切なレベル(AtomicDesign)や最低限のサイズを保つこと。
